@@ -1,0 +1,6 @@
+2026-05-08 15:16:19,985 - INFO - Binance client initialized
+2026-05-08 15:16:19,985 - INFO - Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-05-08 15:16:19,985 - INFO - Order response: {'orderId': 123456789, 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'origQty': '0.01', 'executedQty': '0.01', 'avgPrice': '45000.00', 'status': 'FILLED', 'timeInForce': 'IOC'}
+2026-05-08 15:16:43,695 - INFO - Binance client initialized
+2026-05-08 15:16:43,697 - INFO - Placing order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 45000.0, 'timeInForce': 'GTC'}
+2026-05-08 15:16:43,698 - INFO - Order response: {'orderId': 123456789, 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'origQty': '0.01', 'executedQty': '0', 'avgPrice': '45000.0', 'status': 'NEW', 'timeInForce': 'GTC'}
